@@ -8,7 +8,7 @@ public class main {
 
         asztal.randomTolt();
         asztal.kiirSorok();
-        asztal.rajzol();
+        asztal.asztal();
     }
     
 }

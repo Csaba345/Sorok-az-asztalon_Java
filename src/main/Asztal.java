@@ -56,7 +56,7 @@ public class Asztal {
     }
 
     // 2×2-es vizuális asztal
-    public void rajzol() {
+    public void asztal() {
         int db = getDb();
 
         if (db == 4) {
