@@ -26,10 +26,14 @@ public class Asztal {
     // Random sör generálása
     private Sor randomSor() {
         Random r = new Random();
-        double alkohol = 4 + r.nextDouble() * 4; // 4–8%
+        double alkohol = 4 + r.nextDouble() * 4; // 4–8% között
+        alkohol = Math.round(alkohol * 100) / 100.0; // két tizedesre kerekítés
+
         double menny = r.nextBoolean() ? 0.5 : 0.33;
         String tipus = r.nextBoolean() ? "világos" : "barna";
+
         return new Sor(alkohol, menny, tipus);
+
     }
 
     // Sörök kiírása
